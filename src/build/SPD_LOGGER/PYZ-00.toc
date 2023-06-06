@@ -1,0 +1,4 @@
+('C:\\Users\\RyanCalderon\\Global Health Labs, Inc\\Mologic EVM NAAT - Thermal '
+ 'and Power (1)\\Verification and '
+ 'Validation\\V0\\build\\SPD_LOGGER\\PYZ-00.pyz',
+ [])
