@@ -3,7 +3,7 @@
 
 GUI data logger utilizing PyVisa and PyQt to log channel data to CSV. Communications over USB utilizing PyVisa
 
-images/Siglent_SPD3303X_Programmable_DC_Power_Supply_Series.jpg
+!(/images/Siglent_SPD3303X_Programmable_DC_Power_Supply_Series.jpg)
 
 Logging interval:
 - currently fixed at 1 second
